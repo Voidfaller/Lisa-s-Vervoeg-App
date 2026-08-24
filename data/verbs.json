@@ -1,0 +1,77 @@
+[
+    {
+        "id": 1,
+        "lemma": "werken",
+        "pattern": "regular",
+        "present": {
+            "1st singular": "werk",
+            "2nd singular": "werkt",
+            "3rd singular": "werkt",
+            "plural": "werken"
+        }
+    },
+    {
+        "id": 2,
+        "lemma": "lopen",
+        "pattern": "irregular",
+        "present": {
+            "1st singular": "loop",
+            "2nd singular": "loopt",
+            "3rd singular": "loopt",
+            "plural": "lopen"
+        },
+        "exceptions": {
+            "past.singular": "liep",
+            "past.plural": "liepen",
+            "participle": "gelopen"
+        }
+    },
+    {
+        "id": 3,
+        "lemma": "eten",
+        "pattern": "irregular",
+        "present": {
+            "1st singular": "eet",
+            "2nd singular": "eet",
+            "3rd singular": "eet",
+            "plural": "eten"
+        },
+        "exceptions": {
+            "past.singular": "at",
+            "past.plural": "aten",
+            "participle": "gegeten"
+        }
+    },
+    {
+        "id": 4,
+        "lemma": "drinken",
+        "pattern": "irregular",
+        "present": {
+            "1st singular": "drink",
+            "2nd singular": "drinkt",
+            "3rd singular": "drinkt",
+            "plural": "drinken"
+        },
+        "exceptions": {
+            "past.singular": "dronk",
+            "past.plural": "dronken",
+            "participle": "gedronken"
+        }
+    },
+    {
+        "id": 5,
+        "lemma": "slapen",
+        "pattern": "irregular",
+        "present": {
+            "1st singular": "slaap",
+            "2nd singular": "slaapt",
+            "3rd singular": "slaapt",
+            "plural": "slapen"
+        },
+        "exceptions": {
+            "past.singular": "sliep",
+            "past.plural": "sliepen",
+            "participle": "geslapen"
+        }
+    }
+]
